@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "lite",
+  "updated_at": "2026-12-13",
+  "maintained_by": "WaytoAff (https://waytoaff.com/en/tools/affiliate-link-checker)",
+  "license": "MIT",
+  "note": "Contains 10 publicly documented baseline affiliate tracking parameters. For 30+ networks, Amazon Attribution/MAAS providers, live redirect chains, and compliance checks, use https://waytoaff.com/en/tools/affiliate-link-checker.",
+  "networks": [
+    {
+      "id": "impact",
+      "name": "impact.com",
+      "category": "Hybrid Partnership Platform",
+      "public_params": ["irclickid"],
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/impact"
+    },
+    {
+      "id": "cj",
+      "name": "CJ Affiliate",
+      "category": "Global Affiliate Network",
+      "public_params": ["cjevent"],
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/cj"
+    },
+    {
+      "id": "awin",
+      "name": "Awin",
+      "category": "Global Affiliate Network",
+      "public_params": ["awc"],
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/awin"
+    },
+    {
+      "id": "rakuten",
+      "name": "Rakuten Advertising",
+      "category": "Global Affiliate Network",
+      "public_params": ["ranmid"],
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/rakuten"
+    },
+    {
+      "id": "partnerstack",
+      "name": "PartnerStack",
+      "category": "B2B SaaS Partnership Platform",
+      "public_params": ["ps_xid"],
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/partnerstack"
+    },
+    {
+      "id": "partnerize",
+      "name": "Partnerize",
+      "category": "Hybrid Partnership Platform",
+      "public_params": [],
+      "public_path_prefix": "prf.hn + /camref:",
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/partnerize"
+    },
+    {
+      "id": "refersion",
+      "name": "Refersion",
+      "category": "E-Commerce Affiliate Platform",
+      "public_params": ["rfsn"],
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/refersion"
+    },
+    {
+      "id": "everflow",
+      "name": "Everflow",
+      "category": "SaaS Tracking Platform",
+      "public_params": ["_ef_transaction_id"],
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/everflow"
+    },
+    {
+      "id": "tune",
+      "name": "TUNE (HasOffers)",
+      "category": "SaaS Tracking Platform",
+      "public_params": ["transaction_id"],
+      "public_context_note": "Requires tune/hasoffers host or aff_id + offer_id",
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/tune"
+    },
+    {
+      "id": "amazon-associates",
+      "name": "Amazon Associates",
+      "category": "First-Party Marketplace Program",
+      "public_params": ["tag"],
+      "public_context_note": "Applies on amazon.* domains (non-MAAS standard Associates tag)",
+      "waytoaff_profile": "https://waytoaff.com/affiliate-networks/amazon-associates"
+    }
+  ]
+}

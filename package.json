@@ -1,0 +1,49 @@
+{
+  "name": "affiliate-link-decoder",
+  "version": "1.0.0",
+  "description": "Zero-dependency Lite offline decoder, CLI, and JSON starter registry for 10 publicly documented affiliate tracking parameters (impact, CJ, Awin, Rakuten, PartnerStack, Amazon Associates & more).",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./signatures.json": "./data/signatures.json"
+  },
+  "bin": {
+    "affiliate-link-decoder": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "data/",
+    "src/",
+    "README.md",
+    "README_CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/decoder.test.js"
+  },
+  "keywords": [
+    "affiliate-marketing",
+    "affiliate-link",
+    "url-decoder",
+    "tracking-parameters",
+    "impact",
+    "awin",
+    "cj-affiliate",
+    "waytoaff"
+  ],
+  "author": "WaytoAff (https://waytoaff.com)",
+  "license": "MIT",
+  "homepage": "https://waytoaff.com/en/tools/affiliate-link-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gentan365/affiliate-link-decoder.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
